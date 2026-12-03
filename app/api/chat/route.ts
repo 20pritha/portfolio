@@ -323,8 +323,9 @@ export async function POST(req: NextRequest) {
                         'Content-Type': 'application/json',
               },
               body: JSON.stringify({
-                        model: 'llama-3.3-70b-versatile',
-                        max_tokens: 400,
+                        model: 'openai/gpt-oss-120b',
+                        reasoning_effort: 'low',
+                        max_tokens: 1200,
                         stream: true,
                         temperature: 0.7,
                         messages: [

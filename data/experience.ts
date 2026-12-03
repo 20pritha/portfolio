@@ -2,7 +2,7 @@ const experience = [
   {
     company: 'QUANTUM CAPITAL GROUP (QIL)',
     role: 'AI Engineer Intern',
-    timeframe: 'Jan 2026 – Present',
+    timeframe: 'Jan 2026 – Jul 2026',
     highlights: [
       'Built a GenAI-powered Investor Prospect Engine with Gemini 2.5 Flash and GPT-4o for a $30M AUM oil & gas PE firm.',
       'Designed multi-LLM scoring and async orchestration across 3,065 institutional prospects from 5 data sources.',

@@ -52,6 +52,22 @@ const projects: Project[] = [
     detailsUrl: 'https://github.com/20pritha/ReFaceIt',
     githubUrl: 'https://github.com/20pritha/ReFaceIt',
   },
+  {
+    title: 'Vela — Contactless Heart-Rate Monitor',
+    stack: ['TypeScript', 'MediaPipe', 'rPPG (POS)', 'Vite', 'Vitest'],
+    description: 'Privacy-first browser app that estimates heart rate from a webcam using remote photoplethysmography. Face landmarks pick skin patches, a POS signal pipeline and FFT read the pulse, and a tracker holds the rhythm steady. All processing stays on the device, with no server or recording.',
+    metric: 'Pure-TypeScript signal pipeline with 36 passing unit tests on synthetic pulse signals; deployed on Vercel.',
+    detailsUrl: 'https://vela-heartrate.vercel.app',
+    githubUrl: 'https://github.com/20pritha/contactless-heartrate-detector',
+  },
+  {
+    title: 'Portfolio SLM',
+    stack: ['Qwen2.5-0.5B', 'LoRA', 'MLX', 'Hugging Face'],
+    description: 'Small language model fine-tuned with LoRA on Apple Silicon using a dataset I wrote about my own projects and career, then merged and published on Hugging Face.',
+    metric: 'Full data-to-training-to-publishing cycle for a 0.5B-parameter model.',
+    detailsUrl: 'https://huggingface.co/Prixie22/pritha-portfolio-slm',
+    githubUrl: 'https://github.com/20pritha/slm',
+  },
 ];
 
 export default projects;

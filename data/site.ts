@@ -6,10 +6,10 @@ const site = {
     cta: 'See My Work',
   },
   about: {
-    heading: 'AI engineer, final year. Shipping in production since sem 6.',
+    heading: 'AI engineer. Shipping in production since sem 6.',
     paragraphs: [
-      "I work on LLM pipelines, RAG, and agentic systems — currently at Quantum Capital Group where I've built two production tools used daily by the IR team.",
-      'Previously at NUS for research. My background is in electronics and instrumentation, which shapes how I think about system reliability. Graduating May 2026, open to AI/ML engineering roles.',
+      "I work on LLM pipelines, RAG, and agentic systems — previously at Quantum Capital Group (Jan–Jul 2026), where I built two production tools used daily by the IR team.",
+      'Previously at NUS for research. My background is in electronics and instrumentation, which shapes how I think about system reliability. Open to AI/ML engineering roles.',
     ],
   },
   contact: {

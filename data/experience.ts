@@ -5,7 +5,7 @@ const experience = [
     timeframe: 'Jan 2026 – Jul 2026',
     highlights: [
       'Built a GenAI-powered Investor Prospect Engine with Gemini 2.5 Flash and GPT-4o for a $30M AUM oil & gas PE firm.',
-      'Designed multi-LLM scoring and async orchestration across 3,065 institutional prospects from 5 data sources.',
+      'Designed multi-LLM scoring and async orchestration across ~7,000 institutional prospects from 5 data sources.',
       'Delivered a Flask & JS SPA used daily by the fundraising team, reducing review time from hours to seconds.',
       'Built a Zero-Touch Agentic LLM Evaluation Pipeline using Azure Functions and Gemini-as-judge to evaluate Claude\'s document chat capabilities, replacing a 6-step CLI process with custom factual correctness metrics.',
     ],

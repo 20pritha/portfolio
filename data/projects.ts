@@ -15,7 +15,7 @@ const projects: Project[] = [
     stack: ['FastAPI', 'Gemini', 'RAG', 'Asyncio'],
     description: 'GenAI-enabled LP screening system for a $30M AUM oil & gas PE firm, pulling signals from DealCloud, Preqin, PitchBook, Excel, and Fintrx.',
     metric: 'Reduced prospect review time from hours to seconds for the live fundraising team.',
-    metrics: [{ value: 3065, suffix: '', label: 'institutional prospects' }],
+    metrics: [{ value: 7000, suffix: '', label: 'institutional prospects (approx.)' }],
   },
   {
     title: 'Zero-Touch Eval Pipeline',
